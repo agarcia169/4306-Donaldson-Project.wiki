@@ -1,8 +1,12 @@
 
-#Iteration 01 Requirements:
+#Iteration 01 Requirements
+
 (All below information pulled straight from Dr. Dogdu's repo here: https://github.com/edogdu/software-engineering-course/wiki/Iteration-1:-Requirements)
+
 ###1. Team Info: 
+
 Include team's name, team members' names.
+
 ###2. Vision Statement: 
 Summarize your project in a few sentences.
 ###3. Feature List: 
