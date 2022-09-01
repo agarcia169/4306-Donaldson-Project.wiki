@@ -8,6 +8,4 @@ Iteration 1 Page :
 
 here
 
-Iteration 1 Requirements : 
-
-[here](https://github.com/agarcia169/4306-Donaldson-Project/wiki/Iteration-1---Requirements)
+# [Iteration 1 Requirements](https://github.com/agarcia169/4306-Donaldson-Project/wiki/Iteration-1---Requirements)
