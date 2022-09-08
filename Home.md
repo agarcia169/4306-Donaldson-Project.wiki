@@ -6,4 +6,3 @@ Project objectives:
 
 # [Iteration 1 Delieverable](https://github.com/agarcia169/4306-Donaldson-Project/wiki/Iteration-1:-Requirements-(Delieverable))
 
-# [Iteration 1 Requirements](https://github.com/agarcia169/4306-Donaldson-Project/wiki/Iteration-1---Requirements)
