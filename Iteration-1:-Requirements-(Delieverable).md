@@ -26,17 +26,19 @@ Draw your system's use case model and include here.
 
 > You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
 
-Request ID for Twitter handle. Associate with company name. Company name must be unique.
+#### Adding a company:
 
-Request analysis of company's stored ID through pulldown and button.
+User requests the ability to add a company to the database. Program requests both company name (required/not-null) and Twitter handle (required/not-null). Program verifies that the handle is valid and not already in the database under the retrieved ID and presents information from that account (bio/description, perhaps) and asks to confirm this is the correct account. If confirmed, company is added to database for later use. No further analysis occurs at this time.
 
-Make request to Twitter API for tweet ID#s. 
+#### Pulling down a company's tweets for analysis:
 
-Store ID#s for later individual analysis.
+A pulldown menu of valid companies exists. User selects company from pulldown menu. User asks program (button? command line?) to query for new Tweets. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
 
-Process unanalyzed ID#s.
+Note: this pulls down all relevant data for analysis and storage in the database. No further requests should be required?
 
-Display data?
+#### Display data
+
+Dumps CSV containing powertrain mentions, labeled by time? Ugh. I don't like this one.
 
 ### 7. Architecture: 
 
