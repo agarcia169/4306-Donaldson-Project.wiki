@@ -8,7 +8,7 @@ Joel King, Adebolanle Balogun, Alex Garcia
 
 ### 2. Vision Statement: 
 
-Summarize your project in a few sentences.
+A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
 ### 3. Feature List: 
  
@@ -42,7 +42,10 @@ Dumps CSV containing powertrain mentions, labeled by time? Ugh. I don't like thi
 
 ### 7. Architecture: 
 
-Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
+Python
+Tweepy: a Python library for accessing the Twitter API.
+NLTK: a Python library for tokenizing sentences (and doing sentiment analysis?)
+MySQL: For a database storage area to keep track of companies, their associations with various tweets mentioning powertrain technologies.
 
 ### 8. Nothing needed for 8 : 
 
