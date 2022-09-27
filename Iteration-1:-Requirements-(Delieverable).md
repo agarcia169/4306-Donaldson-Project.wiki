@@ -16,7 +16,7 @@ List the features of final product. If the project/product is in an area that is
 
 ### 4. UML Use Case Diagram: 
 
-Draw your system's use case model and include here.
+![Use Case Diagram v1](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/uml/useCaseModel1.drawio.svg)
 
 ### 5. UI Sketches: 
 
