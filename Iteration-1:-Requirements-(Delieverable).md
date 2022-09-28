@@ -16,7 +16,7 @@ List the features of final product. If the project/product is in an area that is
 
 ### 4. UML Use Case Diagram: 
 
-![Use Case Diagram v1](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/uml/useCaseModel1.drawio.svg)
+![Use Case Diagram v2](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/uml/useCaseModel1v2.drawio.svg)
 
 ### 5. UI Sketches: 
 
