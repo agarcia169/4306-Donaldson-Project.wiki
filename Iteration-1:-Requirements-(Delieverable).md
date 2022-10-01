@@ -18,7 +18,6 @@ List the features of final product. If the project/product is in an area that is
 
 ### 5. UI Sketches: 
 
-(aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/c38ca3bdc2bfa6faf4d0c6f37ed4b37e2be9b75b/donaldson%20mockup.PNG)
 
 ### 6. Key use-cases :
