@@ -10,7 +10,14 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ### 3. Feature List: 
  
-List the features of final product. If the project/product is in an area that is something not common knowledge, include a Domain Analysis along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
+ 
+- Show Historical mentions of powertrain tech by company
+
+- See overall global mentions of powertrain
+
+- Show mentions of selected powertrains
+
+- See all powertrain mentions by percentage
 
 ### 4. UML Use Case Diagram: 
 
