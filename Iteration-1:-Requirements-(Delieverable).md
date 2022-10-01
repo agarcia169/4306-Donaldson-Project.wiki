@@ -25,8 +25,6 @@ List the features of final product. If the project/product is in an area that is
 
 ### 6. Key use-cases :
 
-> You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
-
 #### Adding a company:
 
 User requests the ability to add a company to the database. Program requests both company name (required/not-null) and Twitter handle (required/not-null). Program verifies that the handle is valid and not already in the database under the retrieved ID and presents information from that account (bio/description, perhaps) and asks to confirm this is the correct account. If confirmed, company is added to database for later use. No further analysis occurs at this time.
