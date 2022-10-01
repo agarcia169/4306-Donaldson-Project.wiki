@@ -42,11 +42,3 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 **Tweepy**: a Python library for accessing the Twitter API.  
 **NLTK**: a Python library for tokenizing sentences (and doing sentiment analysis?)  
 **MySQL**: For a database storage area to keep track of companies, their associations with various tweets mentioning powertrain technologies.
-
-### 8. Nothing needed for 8 : 
-
-While no code is required for this submission, you should be downloading and installing various frameworks you have not used before, reading the documentation on how to use those frameworks, installing, running, and playing with provided demo examples, etc. You are also encouraged to develop one-off prototypes if you need to check feasibility of a design idea.
-
-### 9. Optional step :
-
-If your project is a variation on an existing application, mention somewhere the application and describe how you plan to make your project different.
