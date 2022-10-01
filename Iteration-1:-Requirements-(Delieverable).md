@@ -1,7 +1,5 @@
 # Iteration 1
 
-(All below information pulled straight from Dr. Dogdu's repo here: https://github.com/edogdu/software-engineering-course/wiki/Iteration-1:-Requirements)
-
 ### 1. Team Info: 
 
 Joel King, Adebolanle Balogun, Alex Garcia
