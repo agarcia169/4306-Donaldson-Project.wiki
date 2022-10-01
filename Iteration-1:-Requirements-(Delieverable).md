@@ -42,10 +42,10 @@ Dumps CSV containing powertrain mentions, labeled by time? Ugh. I don't like thi
 
 ### 7. Architecture: 
 
-Python
-Tweepy: a Python library for accessing the Twitter API.
-NLTK: a Python library for tokenizing sentences (and doing sentiment analysis?)
-MySQL: For a database storage area to keep track of companies, their associations with various tweets mentioning powertrain technologies.
+**Python**  
+**Tweepy**: a Python library for accessing the Twitter API.  
+**NLTK**: a Python library for tokenizing sentences (and doing sentiment analysis?)  
+**MySQL**: For a database storage area to keep track of companies, their associations with various tweets mentioning powertrain technologies.
 
 ### 8. Nothing needed for 8 : 
 
