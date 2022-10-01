@@ -1,16 +1,16 @@
 # Iteration 1
 
-### 1. Team Info: 
+## 1. Team Info: 
 
 - Joel King
 - Adebolanle Balogun
 - Alex Garcia
 
-### 2. Vision Statement: 
+## 2. Vision Statement: 
 
 A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
-### 3. Feature List: 
+## 3. Feature List: 
  
 - Show Historical mentions of powertrain tech by company
 
@@ -20,15 +20,15 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 - See all powertrain mentions by percentage
 
-### 4. UML Use Case Diagram: 
+## 4. UML Use Case Diagram: 
 
 ![Use Case Diagram v2](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/uml/useCaseModel1v2.drawio.svg)
 
-### 5. UI Sketches: 
+## 5. UI Sketches: 
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/c38ca3bdc2bfa6faf4d0c6f37ed4b37e2be9b75b/donaldson%20mockup.PNG)
 
-### 6. Key use-cases :
+## 6. Key use-cases :
 
 ***
 
@@ -50,7 +50,7 @@ Note: this pulls down all relevant data for analysis and storage in the database
 
 Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
-### 7. Architecture: 
+## 7. Architecture: 
 
 **Python**  
 **Tweepy**: a Python library for accessing the Twitter API.  
