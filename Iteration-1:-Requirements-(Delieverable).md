@@ -2,14 +2,15 @@
 
 ### 1. Team Info: 
 
-Joel King, Adebolanle Balogun, Alex Garcia
+- Joel King
+- Adebolanle Balogun
+- Alex Garcia
 
 ### 2. Vision Statement: 
 
 A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
 ### 3. Feature List: 
- 
  
 - Show Historical mentions of powertrain tech by company
 
@@ -29,15 +30,21 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ### 6. Key use-cases :
 
+***
+
 #### Adding a company:
 
 User requests the ability to add a company to the database. Program requests both company name (required/not-null) and Twitter handle (required/not-null) to be input via keyboard, or via a file it reads in, permitting multiple companies to be added at once. The program verifies that each handle is valid and not already in the database under the retrieved ID and presents information from that account (bio/description, perhaps) and asks to confirm this is the correct account. If confirmed, company is added to database for later use. No further analysis occurs at this time.
+
+***
 
 #### Pulling down a company's tweets for analysis:
 
 A menu listing valid companies exists. User selects company from that menu, or perhaps selects multiple companies, either through the keyboard or via a file read in to the program. User asks program to query for new Tweets, possibly by count, possibly by date range, or other alternatives. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
 
 Note: this pulls down all relevant data for analysis and storage in the database. No further requests that impact the monthly cap should be required?
+
+***
 
 #### Display data
 
