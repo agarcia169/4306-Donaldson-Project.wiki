@@ -37,7 +37,7 @@ Note: this pulls down all relevant data for analysis and storage in the database
 
 #### Display data
 
-Dumps CSV containing powertrain mentions, labeled by time? Ugh. I don't like this one.
+Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
 ### 7. Architecture: 
 
