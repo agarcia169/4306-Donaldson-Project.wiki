@@ -6,13 +6,13 @@ Start with your requirements document (copy it over). Update it based on the fee
 
 ### 1. Project/Product Title
 
-### 2.Team Info:
+### 2. Team Info:
 
-      Team Name: ABJ
+Team Name: ABJ
 
-    - Alex Garcia
-    - Adebolanle Balogun
-    - Joel King
+- Alex Garcia
+- Adebolanle Balogun
+- Joel King
 
 ## 2. Vision Statement: 
 
