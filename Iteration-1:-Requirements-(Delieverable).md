@@ -22,11 +22,11 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ## 4. UML Use Case Diagram: 
 
-![Use Case Diagram v2](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/uml/useCaseModel1v2.drawio.svg)
+![Use Case Diagram v2](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel1v2.drawio.svg)
 
 ## 5. UI Sketches: 
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/c38ca3bdc2bfa6faf4d0c6f37ed4b37e2be9b75b/donaldson%20mockup.PNG)
+![](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/donaldson%20mockup.PNG)
 
 ## 6. Key use-cases :
 
