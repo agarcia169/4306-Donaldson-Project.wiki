@@ -29,9 +29,12 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ## 5. UML Use Case Diagram: Improved use case model from the previous iterations.
 
+
 ## 6. Key use-cases: Improved list of key use cases from the previous iteration.
 
+
 ## 7. Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+
 
 ## 8. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
