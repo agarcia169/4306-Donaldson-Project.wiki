@@ -2,17 +2,21 @@ Your team's submission should include the following.
 
 Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
 
-### Requirements:
+## Requirements:
 
-- #### 1. Project/Product Title
+### 1. Project/Product Title
 
-- #### 2.Team Info:
+### 2.Team Info:
+
       Team Name: ABJ
+
     - Alex Garcia
     - Adebolanle Balogun
     - Joel King
 
-- #### 3. Vision Statement: Summarize your project in a few sentences.
+## 2. Vision Statement: 
+
+A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
 - Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 
