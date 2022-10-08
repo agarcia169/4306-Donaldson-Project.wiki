@@ -27,13 +27,13 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 - See all powertrain mentions by percentage
 
 
-- UML Use Case Diagram: Improved use case model from the previous iterations.
+## 5. UML Use Case Diagram: Improved use case model from the previous iterations.
 
-- Key use-cases: Improved list of key use cases from the previous iteration.
+## 6. Key use-cases: Improved list of key use cases from the previous iteration.
 
-- Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+## 7. Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
-- Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+## 8. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
     - Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
     - Include a picture of how your stack will appear in deployment if it is not standard.
