@@ -34,10 +34,10 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ## 8. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
-    - Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
-    - Include a picture of how your stack will appear in deployment if it is not standard.
-    - Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
-    - List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
+- Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
+- Include a picture of how your stack will appear in deployment if it is not standard.
+- Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
+- List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
 UML Class diagram(s):
 
