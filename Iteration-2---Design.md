@@ -1,8 +1,4 @@
-Your team's submission should include the following.
-
-Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
-
-## Requirements:
+# Requirements:
 
 ### 1. Project/Product Title
 
@@ -51,7 +47,7 @@ UML Class diagram(s):
 - Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
 - Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 
-### Initial code:
+# Initial code:
 
 -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
 -If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
@@ -59,7 +55,7 @@ UML Class diagram(s):
 -All members of the group need to be able to have the dev stack stood up on their own development platform.
 -Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
-### Reading
+# Reading
 
 -[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
 
