@@ -2,7 +2,7 @@ Your team's submission should include the following.
 
 Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
 
-###Your document needs to include all of the following components.
+### Requirements:
 
 - Project/Product Title
 
