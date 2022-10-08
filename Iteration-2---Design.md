@@ -4,15 +4,15 @@ Start with your requirements document (copy it over). Update it based on the fee
 
 Your document needs to include all of the following components.
 
-    -Project/Product Title
+-Project/Product Title
 
-    -Team Info: Include team's name, team members' names.
+-Team Info: Include team's name, team members' names.
 
-    -Vision Statement: Summarize your project in a few sentences.
+-Vision Statement: Summarize your project in a few sentences.
 
-    -Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
+-Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 
-    -UML Use Case Diagram: Improved use case model from the previous iterations.
+-UML Use Case Diagram: Improved use case model from the previous iterations.
 
     -Key use-cases: Improved list of key use cases from the previous iteration.
 
