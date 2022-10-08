@@ -27,36 +27,36 @@ Your document needs to include all of the following components.
 
 UML Class diagram(s):
 
-    - The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
-    - You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
-    - The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
-    - Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
-    - Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
+- The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
+- You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
+- The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
+- Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
+- Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 
-    ### Initial code:
+### Initial code:
 
-    -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
-   -If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
-    -You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
-    -All members of the group need to be able to have the dev stack stood up on their own development platform.
-    -Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
+-For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
+-If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
+-You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
+-All members of the group need to be able to have the dev stack stood up on their own development platform.
+-Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
 ### Submission
 
-    -In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
+-In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
     Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
-    -You will need to make a well-organized and readable wiki.
-    -Use [draw.io](http://draw.io/) to draw UML Use Case Model and UML Class Diagrams, as well as Architecture.
+-You will need to make a well-organized and readable wiki.
+-Use [draw.io](http://draw.io/) to draw UML Use Case Model and UML Class Diagrams, as well as Architecture.
     Print the wiki page as PDF and upload to BB.
 
 ### Reading
 
-    -[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
-    -[UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
-    -[UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
-    -[JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
-    -[UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-    -[Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-    -[Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
+-[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
+-[UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
+-[UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
+-[JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
+-[UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
+-[Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
+-[Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
 
 (Adapted from http://pl.cs.jhu.edu/oose/index.shtml)
