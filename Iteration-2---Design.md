@@ -4,11 +4,15 @@ Start with your requirements document (copy it over). Update it based on the fee
 
 ### Requirements:
 
-- Project/Product Title
+-#### 1. Project/Product Title
 
-- Team Info: Include team's name, team members' names.
+-#### 2.Team Info:
+##### Team Name: ABJ
+- Alex Garcia
+- Adebolanle Balogun
+- Joel King
 
-- Vision Statement: Summarize your project in a few sentences.
+-#### 3. Vision Statement: Summarize your project in a few sentences.
 
 - Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 
