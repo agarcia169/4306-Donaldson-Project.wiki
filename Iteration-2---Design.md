@@ -14,11 +14,18 @@ Team Name: ABJ
 - Adebolanle Balogun
 - Joel King
 
-## 2. Vision Statement: 
+## 3. Vision Statement: 
 
 A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
-- Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
+## 4. Feature List: 
+ 
+- Show Historical mentions of powertrain tech by company
+
+- See overall global mentions of selected powertrain
+
+- See all powertrain mentions by percentage
+
 
 - UML Use Case Diagram: Improved use case model from the previous iterations.
 
