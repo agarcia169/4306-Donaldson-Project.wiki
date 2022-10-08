@@ -1,10 +1,8 @@
-# Iteration 2
+## Your team's submission should include the following.
 
-##Your team's submission should include the following.
+### Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
 
-###Start with your requirements document (copy it over). Update it based on the feedback received from your requirements document, and include the explicit new refinements listed below as well.
-
-###Your document needs to include all of the following components.
+### Your document needs to include all of the following components.
 
     -Project/Product Title
 
@@ -27,7 +25,7 @@
     -Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
     -List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
-    -###UML Class diagram(s):
+    -### UML Class diagram(s):
 
     -The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
     -You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
@@ -35,7 +33,7 @@
     -Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
     -Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 
-    ###Initial code:
+    ### Initial code:
 
     -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
    -If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
@@ -43,7 +41,7 @@
     -All members of the group need to be able to have the dev stack stood up on their own development platform.
     -Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
-###Submission
+### Submission
 
     -In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
     Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
@@ -51,7 +49,7 @@
     -Use [draw.io](http://draw.io/) to draw UML Use Case Model and UML Class Diagrams, as well as Architecture.
     Print the wiki page as PDF and upload to BB.
 
-###Reading
+### Reading
 
     -[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
     -[UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
