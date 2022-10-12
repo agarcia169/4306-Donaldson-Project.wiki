@@ -2,6 +2,8 @@
 
 ### 1. Project/Product Title
 
+Donaldson Twitter Analysis
+
 ### 2. Team Info:
 
 Team Name: ABJ
@@ -22,15 +24,39 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 - See all powertrain mentions by percentage
 
+- Analyze sentiment of mentioned powertrain, provide analyzed data.
 
 ## 5. UML Use Case Diagram: Improved use case model from the previous iterations.
 
+![](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel1v2.drawio.svg)
 
 ## 6. Key use-cases: Improved list of key use cases from the previous iteration.
 
+#### Adding a company:
+
+User requests the ability to add a company to the database. Program requests both company name (required/not-null) and Twitter handle (required/not-null) to be input via keyboard, or via a file it reads in, permitting multiple companies to be added at once. The program verifies that each handle is valid and not already in the database under the retrieved ID and presents information from that account (bio/description, perhaps) and asks to confirm this is the correct account. If confirmed, company is added to database for later use. No further analysis occurs at this time.
+
+***
+
+#### Pulling down a company's tweets for analysis:
+
+A menu listing valid companies exists. User selects company from that menu, or perhaps selects multiple companies, either through the keyboard or via a file read in to the program. User asks program to query for new Tweets, possibly by count, possibly by date range, or other alternatives. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
+
+Note: this pulls down all relevant data for analysis and storage in the database. No further requests that impact the monthly cap should be required?
+
+***
+
+#### Display data
+
+Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
 ## 7. Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/AddCompanySequence%20v1.drawio.svg)
+
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/Selecting%20Companies%20in%20DataBase.drawio.svg)
+
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/MovingTweetsIntoDB.drawio.svg)
 
 ## 8. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
@@ -38,6 +64,8 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 - Include a picture of how your stack will appear in deployment if it is not standard.
 - Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 - List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
+
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture.drawio.svg)
 
 ## 9. UML Class diagram(s):
 
@@ -47,6 +75,10 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 - Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
 - Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
+
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
+
 # Initial code:
 
 -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
@@ -54,6 +86,8 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 -You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
 -All members of the group need to be able to have the dev stack stood up on their own development platform.
 -Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
+
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py)
 
 # Reading
 
