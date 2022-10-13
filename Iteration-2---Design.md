@@ -79,6 +79,9 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
 
+## 9. Project Timeline:
+put stuff here for a timeline ish thing that will encompass the project development over the next 8 weeks
+
 # Initial code:
 
 -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
