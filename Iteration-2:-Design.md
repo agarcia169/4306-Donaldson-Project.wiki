@@ -71,7 +71,7 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 - Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 - List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture.drawio.svg)
+![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture2.drawio.svg)
 
 ## 8. UML Class diagram(s):
 
