@@ -34,7 +34,7 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 ## 4. UML Use Case Diagram: Improved use case model from the previous iterations.
 
-![](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel1v2.drawio.svg)
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/useCaseModel3.drawio.svg)
 
 ## 5. Key use-cases: Improved list of key use cases from the previous iteration.
 
