@@ -88,7 +88,7 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 Process architecture:
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
 
-Model-View-Controller:
+Model-View-Controller:  
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
 
 ## 9. Initial code:
