@@ -17,12 +17,18 @@ Team Name: ABJ
 A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
 ## 3. Feature List: 
- 
+
+- Save a list of company Twitter handles (by Twitter unique ID#).
+
+- Retrieve and store Tweets per Twitter handle.
+
+- Search for Tweets for mentions of alternative powertrains.
+
 - Show Historical mentions of powertrain tech by company
 
 - See overall global mentions of selected powertrain
 
-- See all powertrain mentions by percentage
+- See all or selection of powertrain mentions by percentage
 
 - Analyze sentiment of mentioned powertrain, provide analyzed data.
 
