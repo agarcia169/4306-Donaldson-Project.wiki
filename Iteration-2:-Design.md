@@ -93,7 +93,81 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 - All members of the group need to be able to have the dev stack stood up on their own development platform.
 - Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py) (Mostly not original code. Taken from NLTK example, with their test sentences replaced with tweets. Used this code to verify everyone has everything NLTK-related set up on their machine.)
+
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py) (Testing TweePy functionality.)
+
+```python
+from configparser import RawConfigParser
+import tweepy
+config = RawConfigParser()
+config.read('../config/api_keys.cfg')
+
+#API_KEY = config.get('twitter','api_key')
+#API_KEY_SECRET = config.get('twitter','api_key_secret')
+BEARER_TOKEN = config.get('twitter','bearer_token')
+
+client = tweepy.Client(BEARER_TOKEN)
+thisUser = client.get_user(username="AGCO_Power")
+#thisUser = client.get_user(id=1148529339203543040)
+print(thisUser)
+```
+
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity.)
+
+```python
+import mysql.connector
+from mysql.connector import errorcode
+from configparser import RawConfigParser
+# RawConfigParser is used because certain keys from Twitter use % signs,
+# which the regular parser interprets non-literally.
+config = RawConfigParser()
+
+server_file_location = '../config/server.cfg'
+# An example file for server.cfg. Note the lack of spaces between = signs.
+# [mysql]
+# username=example
+# password=example
+# host=example
+# database=example
+# port=example
+api_key_file_location = '../config/api_keys.cfg'
+# An example file for api_keys.cfg. Note the lack of = signs. 
+# [twitter]
+# API_KEY=example
+# API_KEY_SECRET=example
+# BEARER_TOKEN=example
+
+config.read(server_file_location)
+config.read(api_key_file_location)
+
+API_KEY = config.get('twitter','api_key')
+API_KEY_SECRET = config.get('twitter','api_key_secret')
+BEARER_TOKEN = config.get('twitter','bearer_token')
+USER= config.get('mysql','username')
+DATABASE = config.get('mysql','database')
+HOST = config.get('mysql','host')
+PASSWORD = config.get('mysql','password')
+PORT = config.get('mysql','port')
+
+try:
+  cnx = mysql.connector.connect(user=USER,
+                                host=HOST,
+                                password=PASSWORD,
+                                port=PORT,
+                                database=DATABASE)
+except mysql.connector.Error as err:
+  if err.errno == errorcode.ER_ACCESS_DENIED_ERROR:
+    print("Something is wrong with your user name or password")
+    print(err)
+  elif err.errno == errorcode.ER_BAD_DB_ERROR:
+    print("Database does not exist")
+  else:
+    print(err)
+else:
+  print("WOOOO! We connected!")
+  cnx.close()
+```
 
 ## 10. Project Timeline:
 
