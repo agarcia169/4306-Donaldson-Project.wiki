@@ -1,10 +1,10 @@
 # Requirements:
 
-### 1. Project/Product Title
+### 0. Project/Product Title
 
 Donaldson Twitter Analysis
 
-### 2. Team Info:
+### 1. Team Info:
 
 Team Name: ABJ
 
@@ -12,11 +12,11 @@ Team Name: ABJ
 - Adebolanle Balogun
 - Joel King
 
-## 3. Vision Statement: 
+## 2. Vision Statement: 
 
 A program that grabs Tweets from the official Twitter accounts of companies that do business with Donaldson, and analyzes them for mentions of powertrain alternatives to internal combustion engines. The program can provide that data in aggregate or by company, possibly in a manner indicating chronology and/or positive/negative tone.
 
-## 4. Feature List: 
+## 3. Feature List: 
  
 - Show Historical mentions of powertrain tech by company
 
@@ -26,11 +26,11 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 - Analyze sentiment of mentioned powertrain, provide analyzed data.
 
-## 5. UML Use Case Diagram: Improved use case model from the previous iterations.
+## 4. UML Use Case Diagram: Improved use case model from the previous iterations.
 
 ![](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel1v2.drawio.svg)
 
-## 6. Key use-cases: Improved list of key use cases from the previous iteration.
+## 5. Key use-cases: Improved list of key use cases from the previous iteration.
 
 #### Adding a company:
 
@@ -50,7 +50,7 @@ Note: this pulls down all relevant data for analysis and storage in the database
 
 Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
-## 7. Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+## 6. Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/AddCompanySequence%20v1.drawio.svg)
 
@@ -58,16 +58,16 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/MovingTweetsIntoDB.drawio.svg)
 
-## 8. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
-- Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
+- Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 - Include a picture of how your stack will appear in deployment if it is not standard.
 - Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 - List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture.drawio.svg)
 
-## 9. UML Class diagram(s):
+## 8. UML Class diagram(s):
 
 - The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
 - You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
@@ -79,10 +79,7 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
 
-## 10. Project Timeline:
-put stuff here for a timeline ish thing that will encompass the project development over the next 8 weeks
-
-# Initial code:
+## 9. Initial code:
 
 -For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
 -If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
@@ -91,6 +88,12 @@ put stuff here for a timeline ish thing that will encompass the project developm
 -Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
 [https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py)
+
+## 10. Project Timeline:
+
+- Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
+- Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
+- Include the current snapshot of your project timeline here and also provide a link to your project time (Google Sheets?)
 
 # Reading
 
