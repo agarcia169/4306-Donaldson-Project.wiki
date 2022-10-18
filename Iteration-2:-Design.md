@@ -73,6 +73,8 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 ![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture2.drawio.svg)
 
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/model-view-controller.drawio.svg)
+
 ## 8. UML Class diagram(s):
 
 - The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
@@ -83,8 +85,10 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 (this first picture is showing a database that is currently not in use)
 
+Process architecture:
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
 
+Model-View-Controller:
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
 
 ## 9. Initial code:
