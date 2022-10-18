@@ -113,7 +113,7 @@ thisUser = client.get_user(username="AGCO_Power")
 print(thisUser)
 ```
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity. Significant chunks are not original code.)
 
 ```python
 import mysql.connector
