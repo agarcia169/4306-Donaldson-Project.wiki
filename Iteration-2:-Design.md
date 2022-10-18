@@ -80,7 +80,9 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 - The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
 - Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
 - Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
+
 (this first picture is showing a database that is currently not in use)
+
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
