@@ -1,10 +1,10 @@
 # Requirements:
 
-### 0. Project/Product Title
+## 0. Project/Product Title
 
 Donaldson Twitter Analysis
 
-### 1. Team Info:
+## 1. Team Info:
 
 Team Name: ABJ
 
