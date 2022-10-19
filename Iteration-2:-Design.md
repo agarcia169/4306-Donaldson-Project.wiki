@@ -174,6 +174,91 @@ else:
   cnx.close()
 ```
 
+https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/Iteration2.py
+
+```python
+#This is most of the example code
+#from https://www.nltk.org/howto/sentiment.html
+
+from nltk.classify import NaiveBayesClassifier
+from nltk.corpus import subjectivity
+from nltk.sentiment import SentimentAnalyzer
+from nltk.sentiment.util import *
+import tweepy
+import json
+
+from configparser import RawConfigParser
+# RawConfigParser is used because certain keys from Twitter use % signs,
+# which the regular parser interprets non-literally.
+config = RawConfigParser()
+
+server_file_location = '../config/server.cfg'
+# An example file for server.cfg. Note the lack of spaces between = signs.
+# [mysql]
+# username=example
+# password=example
+# host=example
+# database=example
+# port=example
+api_key_file_location = '../config/api_keys.cfg'
+# An example file for api_keys.cfg. Note the lack of = signs. 
+# [twitter]
+# API_KEY=example
+# API_KEY_SECRET=example
+# BEARER_TOKEN=example
+
+config.read(api_key_file_location)
+
+BEARER_TOKEN = config.get('twitter','bearer_token')
+
+client = tweepy.Client(BEARER_TOKEN)
+thisUser = client.get_user(username='Honda')
+#thisUser = client.get_user(id=1148529339203543040)
+# 1st method for pulling tweets thisUser2 = client.user_timeline(1148529339203543040,1570812262394302467,1570812262394302467,50,2)
+
+#print(thisUser2)
+
+#---------------------------------------------------------
+
+
+# Get User's Tweets
+
+# This endpoint/method returns Tweets composed by a single user, specified by
+# the requested user ID
+
+#user_id = 17341358
+#print(thisUser.data.id)
+#response = client.get_users_tweets(user_id)
+
+response = client.get_users_tweets(thisUser.data.id, max_results=10)
+# By default, only the ID and text fields of each Tweet will be returned
+#for tweet in response.data:
+#print(tweet.id)
+#print(tweet.text)
+sentences = []
+for tweet in response.data: 
+    sentences.append(tweet.text)
+
+sentences.append(client.get_tweet(1582288435288502272).data.text)
+sentences.append(client.get_tweet(1581917582101458944).data.text)
+
+# By default, the 10 most recent Tweets will be returned
+# You can retrieve up to 100 Tweets by specifying max_results
+
+from nltk.sentiment.vader import SentimentIntensityAnalyzer
+
+from nltk import tokenize
+#lines_list = tokenize.sent_tokenize(paragraph)
+#sentences.extend(lines_list)
+for sentence in sentences:
+    sid = SentimentIntensityAnalyzer()
+    print(sentence)
+    ss = sid.polarity_scores(sentence)
+    for k in sorted(ss):
+        print('{0}: {1}, '.format(k, ss[k]), end='')
+    print()
+```
+
 ## 10. Project Timeline:
 
 - Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
