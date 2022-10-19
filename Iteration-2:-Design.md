@@ -42,9 +42,17 @@ User requests the ability to add a company to the database. Program requests bot
 
 ***
 
+#### Selecting companies, date range, powertrains:
+
+A user either selects companies from a command-prompt menu or uploads a CSV containing companies to be selected.
+
+A user can also select a date range, and/or powertrains.
+
+This selection persists until changed, and can be used in multiple steps (such as updating tweets a specific date range of tweets, analyzing tweets, then displaying information about those tweets such as powertrain info, all separate steps).
+
 #### Pulling down a company's tweets for analysis:
 
-A menu listing valid companies exists. User selects company from that menu, or perhaps selects multiple companies, either through the keyboard or via a file read in to the program. User asks program to query for new Tweets, possibly by count, possibly by date range, or other alternatives. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
+Company/date/powertrain selection occurs as above. User asks program to query for new Tweets, possibly by count, possibly by date range, or other alternatives. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
 
 Note: this pulls down all relevant data for analysis and storage in the database. No further requests that impact the monthly cap should be required?
 
