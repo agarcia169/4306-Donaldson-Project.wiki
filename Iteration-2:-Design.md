@@ -273,4 +273,4 @@ Gannt Chart:
 GitHub Projects: 
 https://github.com/users/agarcia169/projects/2
 
-![image](https://user-images.githubusercontent.com/79353261/196582421-80e734f9-4b03-4d3c-b301-03abecb4b524.png)
+![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/chart.svg)
