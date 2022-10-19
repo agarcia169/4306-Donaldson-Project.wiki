@@ -86,8 +86,6 @@ Process architecture (repository-esque):
 
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
-
 (current)
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/UML%20class%20diagram.drawio.png)
 
