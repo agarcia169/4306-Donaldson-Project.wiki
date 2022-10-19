@@ -265,7 +265,7 @@ for sentence in sentences:
 Gannt Chart:
 (https://docs.google.com/spreadsheets/d/1jEJSRBGxjxI4JhSFftpiE_FTMSXZFAIm43WYuJ2ljNY/edit#gid=0)
 
-GitHub Project: 
+GitHub Projects: 
 https://github.com/users/agarcia169/projects/2
 
 ![image](https://user-images.githubusercontent.com/79353261/196582421-80e734f9-4b03-4d3c-b301-03abecb4b524.png)
