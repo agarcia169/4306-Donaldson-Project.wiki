@@ -96,8 +96,7 @@ Database structure relationships
 
 (current)
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/UML%20class%20diagram.drawio.png)
-
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/UML%20class%20diagram_3.drawio.png)
 ## 9. Initial code:
 
 - For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
