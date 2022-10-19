@@ -20,7 +20,7 @@ A program that grabs Tweets from the official Twitter accounts of companies that
 
 - Retrieve and store Tweets per Twitter handle.
 
-- Search for Tweets for mentions of alternative powertrains.
+- Search stored Tweets for mentions of alternative powertrains.
 
 - Show Historical mentions of powertrain tech by company
 
