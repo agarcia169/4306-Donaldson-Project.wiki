@@ -85,6 +85,7 @@ Likely using MySQL.
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/database.drawio.svg)
 
 Database structure relationships
+
 ![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
 
 (current)
