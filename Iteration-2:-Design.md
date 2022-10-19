@@ -66,13 +66,12 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 
 ## 7. Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
-- Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
-- Include a picture of how your stack will appear in deployment if it is not standard.
-- Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
-- List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
-
 Process architecture (repository-esque):
 ![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture2.drawio.svg)
+
+Using NLTK framework. Particularly VADER. Maybe others.
+Using TweePy to access Twitter.
+Likely using MySQL.
 
 ## 8. UML Class diagram(s):
 
@@ -264,21 +263,3 @@ for sentence in sentences:
 - Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
 - Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
 - Include the current snapshot of your project timeline here and also provide a link to your project time (Google Sheets?)
-
-# Reading
-
--[UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
-
--[UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
-
--[UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
-
--[JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
-
--[UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-
--[Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-
--[Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
-
-(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)
