@@ -1,12 +1,10 @@
 # Requirements:
 
-## 0. Project/Product Title
-
-Donaldson Twitter Analysis
+## Donaldson Twitter Analysis
 
 ## 1. Team Info:
 
-Team Name: ABJ
+Team Name: D.O.N.A.L.D.S.O.N T.W.I.T.T.E.R A.N.A.L.Y.S.I.S
 
 - Alex Garcia
 - Adebolanle Balogun
