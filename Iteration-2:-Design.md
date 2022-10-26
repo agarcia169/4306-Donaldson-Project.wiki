@@ -111,4 +111,4 @@ Gannt Chart:
 GitHub Projects: 
 https://github.com/users/agarcia169/projects/2
 
-![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/chart.svg)
+
