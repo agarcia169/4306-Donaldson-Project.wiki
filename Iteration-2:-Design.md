@@ -90,7 +90,7 @@ Likely using MySQL.
 
 Database structure relationships
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.svg)
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/relationships.drawio.png)
 
 (current)
 
