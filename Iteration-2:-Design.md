@@ -73,7 +73,10 @@ Dumps CSV containing powertrain mentions, labeled by time or other methods of ca
 ## 7. Architecture:
 
 Process architecture (repository-esque):
-![image](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/architecture2.drawio.svg)
+
+![Architecture](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Shrunk.drawio.png)
+
+![Expanded architecture](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Expanded.drawio.png)
 
 Using NLTK framework. Particularly VADER. Maybe others.
 Using TweePy to access Twitter.
@@ -91,22 +94,33 @@ Database structure relationships
 
 (current)
 
-![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/UML%20class%20diagram_3.drawio.png)
+![SharedConnectors](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-ConnectorsClass.drawio.png)
+
+![HandleManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-HandleManagement.drawio.png)
+
+![PowertrainManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-PowertrainManagement.drawio.png)
+
+![TweetManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-TweetManipClass.drawio.png)
+
+![VADERAnalysisManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-VADERAnalysisClass.drawio.png)
+
 ## 9. Initial code:
 
 [https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py) (Mostly not original code. Taken from NLTK example, with their test sentences replaced with tweets. Used this code to verify everyone has everything NLTK-related set up on their machine.)
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py) (Testing TweePy functionality.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/keyGetTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py) (Testing TweePy functionality.)
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity. Significant chunks are not original code.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity. Significant chunks are not original code.)
 
+https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/Iteration2.py
 
-https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/Iteration2.py
-
+Supplemental for second turn-in: https://github.com/agarcia169/4306-Donaldson-Project/tree/main/prototyping
 
 ## 10. Project Timeline:
 Gannt Chart:
 (https://docs.google.com/spreadsheets/d/1jEJSRBGxjxI4JhSFftpiE_FTMSXZFAIm43WYuJ2ljNY/edit#gid=0)
+
+![](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/chart.png)
 
 GitHub Projects: 
 https://github.com/users/agarcia169/projects/2
