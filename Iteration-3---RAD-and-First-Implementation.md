@@ -3,7 +3,8 @@
 ### 1. Introduction
 
 i. Purpose of the System
-The Purpose of the disaj
+The Purpose of the
+
 ii. Scope of the system
 
 iii. Objectives and success criteria of the project
