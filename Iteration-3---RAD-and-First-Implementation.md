@@ -3,7 +3,7 @@
 ### 1. Introduction
 
 i. Purpose of the System
-
+The Purpose of the disaj
 ii. Scope of the system
 
 iii. Objectives and success criteria of the project
@@ -13,5 +13,3 @@ iv. Definitions, acronyms, and abbreviations
 v. References
 
 vi. Overview
-
-bob 
