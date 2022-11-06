@@ -48,7 +48,7 @@
 ***
 2. ### Current System
 
-   Their is no current system
+   There is no current system
 
 ***
 3. ### Proposed System
