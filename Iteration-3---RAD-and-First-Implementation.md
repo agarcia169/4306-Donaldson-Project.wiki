@@ -188,7 +188,7 @@ Object models:
 
   ![VADERAnalysisManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-VADERAnalysisClass.drawio.png)
 
-  ![Expanded architecture](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Expanded.drawio.png)
+  Expanded architecture may be viewed here, but is too large for viewing in this page: <https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Expanded.drawio.png>
 
 ***
 
