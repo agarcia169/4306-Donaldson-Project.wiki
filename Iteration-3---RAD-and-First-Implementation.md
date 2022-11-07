@@ -41,14 +41,10 @@
       
       https://ojs.aaai.org/index.php/ICWSM/article/view/14550
 
-   - Overview
-
-     The system allows the user to grab Tweets, analyze them and store the results so that Donaldson can see what kind of market trends their clients are leaning towards.
-
 ***
 2. ### Current System
 
-   The current system that Donaldson uses is not known to us except that the system was slow and unreliable meaning Donaldson could not get the correct data or atleast the information that they want from it which could stem from the system not having a way to seperate different types of tweets or from the system not being able to detect the tone of a message so that Donaldson could know the public consensus about how they feel on a certain topic and that is something we would like to change.
+   There is no current system
 
 ***
 3. ### Proposed System
@@ -59,7 +55,7 @@
 
      In addition to this tone analysis, we will also attempt to flag any tweet that may potentially be about a particular alternative power-train, for any analysis that might be done on it.
 
-     In addition to this, we will attempt to build methods of extracting potentially useful information from the Tweets gathered, such as frequency mentioning various power-trains, how frequently those mentions occur in the context of how frequently the company Tweets overall, whether the frequency is changing, etc.
+     Also, we will attempt to build methods of extracting potentially useful information from the Tweets gathered, such as frequency mentioning various power-trains, how frequently those mentions occur in the context of how frequently the company Tweets overall, whether the frequency is changing, etc.
 
    - Functional requirements
 
@@ -144,19 +140,39 @@
 
    - System Models
    
-     Use Case: 
+    - Use Case:
 
-     ~~scenarios? wtf even are these?~~ "User Stories" go here. See slides from Ch 3.
+      ![Use Case](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel3.drawio.png)
+
+    - User Stories:
+
+      #### Adding a company:
+
+      User requests the ability to add a company to the database. Program requests Twitter handle (required/not-null) to be input via keyboard, or via a file it reads in, permitting multiple companies to be added at once. The program verifies that each handle is valid and not already in the database under the retrieved ID and presents information from that account (bio/description, perhaps) and asks to confirm this is the correct account. If confirmed, company is added to database for later use. No further analysis occurs at this time.
+
+      ***
+
+      #### Pulling down a company's tweets for analysis:
+
+      A menu listing valid companies exists. User selects company from that menu, or perhaps selects multiple companies, either through the keyboard or via a file read in to the program. User asks program to query for new Tweets, possibly by count, possibly by date range, or other alternatives. Program asks for confirmation, with warnings on how this request will impact the Tweet caps. Both quarter-hourly and monthly caps are involved in this. If the user confirms the action, [this API interface](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets#tab2) is queried.
+
+      Note: this pulls down all relevant data for analysis and storage in the database. No further requests that impact the monthly cap should be required?
+
+      ***
+
+      #### Display data
+
+      Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
      Object models:
 
-     - Database:
+    - Database:
 
-       ![Database Object Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration3/database-Page-2v2.drawio.png)
+       ![Database Object Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration3/database-Page-2.drawio.png)
 
      ----
 
-     - Code:
+    - Code:
 
        ![Code Object Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration2/architecture-Shrunk.drawio.png)
 
@@ -165,12 +181,6 @@
     - Dynamic model (state):
 
       ![Dynamic Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration3/dynamic.drawio.png)
-
-     ----
-
-    - Use Case:
-
-      ![Use Case](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/useCaseModel3.drawio.png)
 
      ----
 
