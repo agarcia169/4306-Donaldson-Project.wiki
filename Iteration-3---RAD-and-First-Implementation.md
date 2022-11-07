@@ -176,7 +176,19 @@ Object models:
 
 ### Code
 
-  ![Code Object Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration2/architecture-Shrunk.drawio.png)
+  ![Architecture](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Shrunk.drawio.png)
+
+  ![SharedConnectors](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-ConnectorsClass.drawio.png)
+
+  ![HandleManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-HandleManagement.drawio.png)
+
+  ![PowertrainManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-PowertrainManagement.drawio.png)
+
+  ![TweetManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-TweetManipClass.drawio.png)
+
+  ![VADERAnalysisManagement](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/classes/architecture-VADERAnalysisClass.drawio.png)
+
+  ![Expanded architecture](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/iteration2/architecture-Expanded.drawio.png)
 
 ***
 
@@ -185,6 +197,14 @@ Object models:
 ![Dynamic Model](https://raw.githubusercontent.com/agarcia169/4306-Donaldson-Project/main/images/iteration3/dynamic.drawio.png)
 
 ***
+
+### Sequence Diagrams
+
+![Adding A Company](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/AddCompanySequence%20v1.drawio.svg)
+
+![Selecting A Company](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/Selecting%20Companies%20in%20DataBase.drawio.svg)
+
+![Moving Tweets To Database](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/images/MovingTweetsIntoDB.drawio.svg)
 
 ## Glossary
 
