@@ -1,14 +1,14 @@
-# Donaldson Twitter Analysis
+# Donaldson Company Twitter Analysis
 
 ## Introduction
 
 ### Purpose of the System
 
-This Project is for The company Donaldson Filtration which is a global company that creates filters for hundreds and thousands of different products. Donaldson is looking to the future with this project and would like us to create a system to analyze Tweets that their clients are creating for mentions of different power-train alternatives to combustion engines. In doing this Donaldson is looking to the future and seeking to be well prepared for any new emerging technologies so that they can effectively corner the market.
+This project is for the company Donaldson Filtration which is a global company that creates filters for hundreds and thousands of different products. Donaldson is looking to the future with this project and would like us to create a system to analyze Tweets that their clients are creating for mentions of different power-train alternatives to combustion engines. In doing this Donaldson is looking to the future and seeking to be well prepared for any new emerging technologies so that they can effectively corner the market.
 
 ### Scope of the system
 
-The system will grab Tweets from twitter and store them in our database we have created. Once there are Tweets in the database the user will be able to either grab more Tweets or use built-in natural language processing methods to analyze Tweets already in the database. The user will also be able enter in new companies and power-train alternatives into the database to enable more customized data processing.
+The system will grab Tweets from Twitter and store them in our database we have created. Once there are Tweets in the database the user will be able to either grab more Tweets or use built-in natural language processing methods to analyze Tweets already in the database. The user will also be able enter in new companies and power-train alternatives into the database to enable more customized data processing.
 
 ### Objectives and success criteria of the project
 
@@ -78,6 +78,8 @@ Also, we will attempt to build methods of extracting potentially useful informat
   They seem utterly uninterested in using the code we provide, instead being more interested in the data we produce with it. The code may end up being nothing more than a reference point for them to identify how we obtained a specific result in the data we provide them.
 
   In our own opinion, we would likely prefer to have a system that is at a minimum usable enough that you can get data out through a text-based menu, but please refer to the Interface section below.
+
+  Installation should be as clear as we can make it. We should make clear what packages need to be installed, what tokens from Twitter APIs need to be obtained, and how to construct any necessary configuration files.
 
 ### Reliability
 
@@ -166,6 +168,8 @@ Note: this pulls down all relevant data for analysis and storage in the database
 
 Dumps CSV containing powertrain mentions, labeled by time or other methods of categorization. May be as a simple CSV for use in whatever program Donaldson deems fit? This avoids locking them into whatever poor UI we would likely settle on.
 
+Donaldson has also requested graphs. I don't believe any of us have any serious experience with statistical analysis, but we can certainly try to make some graphs?
+
 ### Object Models
 
 #### Database Diagram
@@ -224,7 +228,7 @@ As the data seems to be the focus of Donaldson's interest, a sample copy of an i
 
 ### HandleManagement
 
-<https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/HandleManagement/HandleDataCollector.py>
+<https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/HandleManagement>
 
 #### HandleDataCollector
 
