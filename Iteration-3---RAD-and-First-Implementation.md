@@ -235,7 +235,7 @@ As the data seems to be the focus of Donaldson's interest, a sample copy of an i
 #### HandleDataCollector
 
 ```python
-get_handle_from_twitter(): # Retrieves a Twitter Users handle
+get_handle_from_twitter(): # Returns a Twitter ID, username, description, and name.
 ```
 
 #### ManageHandles
@@ -256,7 +256,7 @@ get_twitter_id (): # Get the ID# from the DB of a provided handle
   
 ```python
 get_db_connection(): # Establishes an immutable connection to the DB server. 
-# Once set (with the relevant fields) it can not be changed.
+# Once set (with the relevant fields) it can not be changed. (Singleton)
 ```
 
 #### twitterConnection
@@ -264,7 +264,7 @@ get_db_connection(): # Establishes an immutable connection to the DB server.
 ```python
 get_twitter_connection(): # Called with a Twitter Bearer Token ONE TIME ONLY 
 # to initialize a connection to twitter. Thereafter, called with no arguments 
-# to get a tweepy.Client object with that connection in it.
+# to get a tweepy.Client object with that connection in it. (Singleton)
 ```
 
 ### PowertrainManagement
