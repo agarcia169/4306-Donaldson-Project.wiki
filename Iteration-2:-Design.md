@@ -106,15 +106,15 @@ Database structure relationships
 
 ## 9. Initial code:
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/sentimentTest.py) (Mostly not original code. Taken from NLTK example, with their test sentences replaced with tweets. Used this code to verify everyone has everything NLTK-related set up on their machine.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/sentimentTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/sentimentTest.py) (Mostly not original code. Taken from NLTK example, with their test sentences replaced with tweets. Used this code to verify everyone has everything NLTK-related set up on their machine.)
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/keyGetTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/keyGetTest.py) (Testing TweePy functionality.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/keyGetTest.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/keyGetTest.py) (Testing TweePy functionality.)
 
-[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping/testConnect.py) (Used to test MySQL connectivity. Significant chunks are not original code.)
+[https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/testConnect.py](https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/testConnect.py) (Used to test MySQL connectivity. Significant chunks are not original code.)
 
 https://github.com/agarcia169/4306-Donaldson-Project/blob/main/oldPrototyping/Iteration2.py
 
-Supplemental for second turn-in: https://github.com/agarcia169/4306-Donaldson-Project/tree/main/prototyping
+Supplemental for second turn-in: ~~https://github.com/agarcia169/4306-Donaldson-Project/blob/main/prototyping~~ (edit: now https://github.com/agarcia169/4306-Donaldson-Project/blob/main/src)
 
 ## 10. Project Timeline:
 Gannt Chart:
